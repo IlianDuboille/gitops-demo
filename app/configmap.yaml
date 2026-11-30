@@ -6,4 +6,4 @@ data:
   index.html: |
     <!doctype html>
     <html lang="fr"><head><meta charset="utf-8"><title>GitOps demo</title></head>
-    <body><h1>Déployé par ArgoCD</h1><p>Version 1</p></body></html>
+    <body><h1>Déployé par ArgoCD</h1><p>Version 2</p></body></html>
